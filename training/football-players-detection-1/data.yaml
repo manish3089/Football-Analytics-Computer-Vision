@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['ball', 'goalkeeper', 'player', 'referee']
+
+roboflow:
+  workspace: manish-chaudhary-jvark
+  project: football-players-detection-3zvbc-3k0il
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/manish-chaudhary-jvark/football-players-detection-3zvbc-3k0il/dataset/1
